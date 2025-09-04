@@ -1,0 +1,106 @@
+/* ...existing code... */
+.contenedor-review {
+  width: 1170px;
+  height: 280px;
+  margin: 10px 10px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: whitesmoke;
+  box-shadow: 0 3px 13px 1px rgba(0 0 0 / 30% );
+  border-radius: 10px;
+}
+
+.imagen-review {
+  width: 180px;
+  height: 100%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.review-full {
+  text-align: justify;
+  padding: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  line-height: 1rem;
+}
+
+.titulo-review {
+  font-size: 1.3rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+}
+
+.calificacion {
+  font-size: 1.1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+  color: orange;
+}
+
+/* --- Responsive styles --- */
+@media (max-width: 1200px) {
+  .contenedor-review {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+    padding: 20px 0;
+  }
+  .imagen-review {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+  .review-full {
+    padding: 20px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contenedor-review {
+    width: 100%;
+    margin: 10px 0 30px;
+    padding: 10px 0;
+  }
+  .imagen-review {
+    width: 90px;
+    height: 90px;
+  }
+  .review-full {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+  .titulo-review {
+    font-size: 1.1rem;
+  }
+  .calificacion {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contenedor-review {
+    flex-direction: column;
+    width: 100%;
+    margin: 5px 0 20px;
+    padding: 5px 0;
+  }
+  .imagen-review {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+  }
+  .review-full {
+    padding: 5px;
+    font-size: 0.9rem;
+  }
+  .titulo-review {
+    font-size: 1rem;
+  }
+  .calificacion {
+    font-size: 0.95rem;
+  }
+}
